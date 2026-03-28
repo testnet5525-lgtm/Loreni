@@ -1,0 +1,18 @@
+{
+  "builds": [
+    {
+      "src": "tea.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/tea.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/tea.html"
+    }
+  ]
+}
